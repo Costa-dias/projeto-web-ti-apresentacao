@@ -1,5 +1,9 @@
 # Evolução apresentada
 
+## 3.9.2 — revisão documental em 15/12/2026
+
+Apresentação atualizada para refletir os dois dashboards lado a lado em telas amplas, gráfico circular e detalhamento por categoria no Dashboard 2, navegação horizontal responsiva em telas menores e os recursos atuais de pendências/recorrências. A documentação descreve a aplicação privada e não afirma que a revisão documental seja um deploy.
+
 ## 3.2.0 — revisão de 06/11/2026
 
 Agrupamento visual das unidades/setores por maiúsculas, cobertura dos indicadores e consulta de registros com datas inválidas ou unidade ausente. Ajuste do texto sobre sincronização da biblioteca. Sem migração automática dos dados.
