@@ -1,17 +1,18 @@
 # Assistente de TI — apresentação profissional
 
-**Versão documentada: 3.2.0 · revisão da documentação em 07/11/2026**
+**Documentação revisada em 15/12/2026 · aplicação privada na linha 3.9.2**
 
-Aplicação privada desenvolvida para organizar atendimentos de TI, consultar soluções anteriores e manter uma biblioteca técnica. Esta apresentação não oferece acesso à aplicação nem divulga código privado ou registros reais.
+Aplicação privada desenvolvida para organizar atendimentos de TI, acompanhar ordens de serviço, consultar soluções anteriores e manter uma biblioteca técnica. Esta apresentação não oferece acesso à aplicação nem divulga código privado ou registros reais.
 
-## Como funciona
+## Recursos documentados
 
-- **Ordens de serviço:** cadastro rápido, continuação e edição, conclusão validada e histórico de alterações. Novos registros vão para OS Geral, inclusive com datas retroativas; os antigos permanecem na origem.
-- **Dashboard:** totais, conclusão, evolução mensal, categorias estimadas e unidades/setores. Variações de maiúsculas são agrupadas na exibição, preservando a planilha original. A área Registros para revisar permite conferir datas inválidas e unidades não informadas.
-- **Recorrências:** agrupamentos por local e tipo de equipamento, com causas registradas e limites explícitos quando faltam informações.
-- **Base de Conhecimento:** comandos Windows, procedimentos, casos atípicos e artigos pessoais. Filtros por sistema, favoritos e vínculo com a OS de origem. Artigos pessoais e favoritos sincronizam em uma aba separada do Google Sheets.
-- **Gemini opcional:** contexto passa por revisão de privacidade antes de qualquer envio; a biblioteca não é enviada automaticamente.
-- **Acesso privado:** Google OAuth, sessão por inatividade, gerenciamento de dispositivos e controle explícito de navegador confiável. A autenticação adicional é decidida pelo Google.
+- **Ordens de serviço:** cadastro, continuação, edição, conclusão validada e histórico de alterações. Novas OS seguem para OS Geral, inclusive com datas retroativas; registros antigos permanecem em suas abas de origem.
+- **Dois dashboards:** painel operacional e painel comparativo apresentados lado a lado em telas amplas. O segundo inclui distribuição circular e detalhamento por categoria; em telas menores, os painéis têm navegação horizontal responsiva.
+- **Indicadores:** totais, conclusão, pendências, categorias estimadas, natureza do trabalho, setores e evolução mensal. São análises derivadas dos registros disponíveis, não métricas homologadas de produtividade ou SLA.
+- **Pendências e recorrências:** agrupamentos por local/equipamento, idade das pendências e causas classificadas somente quando há evidência textual suficiente.
+- **Base de Conhecimento:** comandos Windows/CMD, procedimentos, casos atípicos e artigos pessoais, com filtros por sistema, favoritos e vínculo de referência com a OS de origem.
+- **Gemini opcional:** o contexto passa por revisão de privacidade antes de qualquer envio; a biblioteca não é enviada automaticamente.
+- **Acesso privado:** Google OAuth, sessões com expiração por inatividade, gerenciamento de dispositivos e controle de navegador confiável.
 
 ## Minha participação
 
@@ -25,12 +26,12 @@ A planilha continua como armazenamento principal. Os indicadores são derivados 
 
 ## Exemplo fictício
 
-Uma OS de impressora pode ser registrada rapidamente e complementada após os testes. O dashboard apresenta seu estado; um procedimento incomum pode originar um rascunho de artigo, revisado antes de integrar a biblioteca. Este exemplo não representa um chamado real.
+Uma OS de impressora pode ser registrada rapidamente e complementada após os testes. Os painéis apresentam o estado dos registros; um procedimento incomum pode originar um rascunho de artigo, revisado antes de integrar a biblioteca. Este exemplo não representa um chamado real.
 
 ## Privacidade e limites
 
 Código-fonte, credenciais, configurações privadas e dados operacionais permanecem no ambiente privado. Não são fornecidos pacientes, usuários, chamados reais ou acesso ao sistema. O portfólio apresenta uma captura real do formulário vazio, sem dados pessoais ou relatos de atendimentos. A demonstração interativa usa dados fictícios.
 
-A versão documentada descreve a revisão de código; a versão em produção deve ser conferida no rodapé da aplicação. Testes locais e simulações não comprovam disponibilidade contínua das integrações externas.
+Esta documentação descreve recursos verificados no repositório; a versão efetivamente publicada deve ser conferida no rodapé da aplicação privada. Testes locais e simulações não comprovam disponibilidade contínua das integrações externas.
 
 [Notas da evolução](RELEASES.md).
