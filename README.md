@@ -1,8 +1,17 @@
 # Assistente de TI — apresentação profissional
 
-**Documentação revisada em 15/12/2026 · aplicação privada na linha 3.9.2**
+**Documentação revisada em 22/12/2026 · aplicação privada na versão 4.0.1**
 
 Aplicação privada desenvolvida para organizar atendimentos de TI, acompanhar ordens de serviço, consultar soluções anteriores e manter uma biblioteca técnica. Esta apresentação não oferece acesso à aplicação nem divulga código privado ou registros reais.
+
+## Atualização da versão 4.0.1 — 21/12/2026
+
+- Captura Rápida com mini chat persistente para anotações e registros preliminares.
+- Aviso dentro do aplicativo ao abrir quando há anotações rápidas ainda não tratadas.
+- Ações para validar/concluir ou excluir logicamente anotações; a exclusão lógica não apaga OS oficiais.
+- Google Sheets permanece como armazenamento principal.
+- A versão 4.0.1 foi validada pelo usuário no PC em 21/12/2026.
+- Notificações push reais com o PWA fechado continuam fora desta entrega.
 
 ## Recursos documentados
 
@@ -32,6 +41,6 @@ Uma OS de impressora pode ser registrada rapidamente e complementada após os te
 
 Código-fonte, credenciais, configurações privadas e dados operacionais permanecem no ambiente privado. Não são fornecidos pacientes, usuários, chamados reais ou acesso ao sistema. O portfólio apresenta uma captura real do formulário vazio, sem dados pessoais ou relatos de atendimentos. A demonstração interativa usa dados fictícios.
 
-Esta documentação descreve recursos verificados no repositório; a versão efetivamente publicada deve ser conferida no rodapé da aplicação privada. Testes locais e simulações não comprovam disponibilidade contínua das integrações externas.
+Esta documentação descreve os recursos da versão 4.0.1, publicada no Render em 21/12/2026 e validada pelo usuário no PC na mesma data. A validação prática não implica disponibilidade contínua das integrações externas. Testes locais e simulações não comprovam disponibilidade contínua das integrações externas.
 
 [Notas da evolução](RELEASES.md).
