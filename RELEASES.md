@@ -1,3 +1,10 @@
+## Atualização documental — 22/12/2026 (sem mudança de versão)
+
+- Apresentação alinhada à versão privada 4.0.1, publicada e validada no PC em 21/12/2026.
+- Captura Rápida, mini chat persistente e avisos internos para anotações pendentes documentados.
+- Notificações push com o PWA fechado permanecem fora do escopo.
+- Nenhum dado operacional ou código privado foi publicado.
+
 # Evolução apresentada
 
 ## 3.9.2 — revisão documental em 15/12/2026
